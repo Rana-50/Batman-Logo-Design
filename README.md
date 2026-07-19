@@ -7,9 +7,9 @@ This project demonstrates the creation of the Batman logo using basic sketching 
 ## 🛠️ Tools Used
 - Onshape
 
-  ## ✨ Features
+## ✨ Features
 - 2D sketch of the Batman logo.
 - 3D extrusion from the sketch.
 
-  ## 🎯 Learning Outcomes
+## 🎯 Learning Outcomes
 - Creating sketches in Onshape.
